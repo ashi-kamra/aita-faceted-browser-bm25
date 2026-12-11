@@ -1,6 +1,8 @@
 # AITA Faceted Browser
  
 A faceted search browser for 300 posts from Reddit's r/AITAH, built with React and Vite. It works like an online shopping page: filter the posts with the facets on the left, or search by keyword and narrow the ranked results with the same facets.
+
+Besides running it locally, this browser can also be accessible through this link: https://ashi-kamra.github.io/aita-faceted-browser-bm25/
  
 ## Features
  
